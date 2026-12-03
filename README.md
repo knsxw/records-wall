@@ -62,3 +62,5 @@ The room, avatar, and twelve illustrated covers use the exact Higgs image URLs f
 ## Verification
 
 Run `npm run build` to check that Vite can parse and bundle the application. For interaction QA, check desktop and narrow portrait viewports, drag / wheel / keyboard browsing, rapid shelf changes, play / pause, Escape return, resizing with a record pulled, and reduced-motion settings. Audio requires a browser with Web Audio support and an enabled output device.
+
+Verified during implementation: production build; live image loading; sleeve pull; play-state toggle; next-record navigation; and return control. Auditory output and the full device matrix still require manual listening/device checks.
