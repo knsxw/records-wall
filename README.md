@@ -57,7 +57,7 @@ The inline `DATA` object holds the supplied image URLs and album metadata. `cove
 
 ## Assets and connectivity
 
-The room and twelve illustrated covers use the exact Higgs image URLs from the supplied brief. The Klaus avatar uses the supplied photo, bundled locally as `public/klaus-avatar.jpg`. Manrope and JetBrains Mono load from Google Fonts with system fallbacks. These resources require internet access and depend on their external hosts. Plain sleeves and audio are generated locally. Asset rights remain with their respective owners; confirm rights before public redistribution. No analytics, persistence, or third-party application scripts are included.
+The room and twelve illustrated covers use the exact Higgs image URLs from the supplied brief. The Klaus avatar uses the approved white–lilac background edit, bundled locally as `public/klaus-avatar-themed.png`. The original supplied photo is retained as `public/klaus-avatar.jpg`. Manrope and JetBrains Mono load from Google Fonts with system fallbacks. These resources require internet access and depend on their external hosts. Plain sleeves and audio are generated locally. Asset rights remain with their respective owners; confirm rights before public redistribution. No analytics, persistence, or third-party application scripts are included.
 
 ## Verification
 
